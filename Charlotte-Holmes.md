@@ -1,6 +1,8 @@
 Nickname(s): Charlie, 
 
-Birth Date:
+Conception Date: September 1, 1888
+
+Birth Date: June 1, 1889.
 
 Age:
 
