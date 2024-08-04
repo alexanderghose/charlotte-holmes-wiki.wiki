@@ -1,5 +1,5 @@
 
-Name | Age in 1925 | Description | Public Domain Proof | Birth Proof
+Name | Age in 1925 | Description | Public Domain? | Birth Proof
 -- | -- | -- | -- | --
 Sherlock Holmes | 71 | A renowned detective known for his keen observational skills and logic. | Expired in 2023 | A Study in Scarlet (1887)
 Dracula (j/k) | 494 | The iconic vampire created by Bram Stoker. | Expired in 1962 | Dracula (1897)
