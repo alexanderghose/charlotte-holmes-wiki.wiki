@@ -13,8 +13,9 @@ Sexual Orientation: Straight
 
 Occupation: Businessman (according to him most would say criminal/anarchist maybe, akin to the Joker but less maniac and more calculating, although not one to stay in the shadows like Moriarty: he is out in the open and like Joker, loves to cause chaos and to watch the world burn!)
 
-Nationality: French but really up to speculation. Possibly Romani? He frequently assumes the roles of French aristocrats, businessmen, and common citizens to carry out his crimes and blend into Parisian society. He has used the following passports (if that means anything) to impersonate the following people:
+Nationality: 
 
+* French but really up to speculation. Possibly Romani? He frequently assumes the roles of French aristocrats, businessmen, and common citizens to carry out his crimes and blend into Parisian society. He has used the following passports (if that means anything) to impersonate the following people:
 * British: Lord Beltham: Fantômas impersonates British nobility, utilizing the reputation and influence associated with British aristocracy to further his schemes. 
 * American: Various Roles: On occasions, Fantômas adopts American personas, taking advantage of the perception of Americans as wealthy and influential to manipulate situations in his favor. 
 * Italian: Count Fedele di Sarpi: He has assumed Italian identities, playing into the image of the charismatic and cultured Italian nobleman. * Spanish: Don Luis de la Heredia: Fantômas has taken on Spanish identities, using the allure and mystery of Spanish nobility. 
