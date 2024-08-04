@@ -2,7 +2,7 @@
 Name | Age in 1925 | Description | Public Domain Proof | Birth Proof
 -- | -- | -- | -- | --
 Sherlock Holmes | 71 | A renowned detective known for his keen observational skills and logic. | Expired in 2023 | A Study in Scarlet (1887)
-Dracula | 494 | The iconic vampire created by Bram Stoker. | Expired in 1962 | Dracula (1897)
+Dracula (j/k) | 494 | The iconic vampire created by Bram Stoker. | Expired in 1962 | Dracula (1897)
 Frankenstein's Monster | 107 | The creature created by Victor Frankenstein in Mary Shelley's novel. | Expired in 1986 | Frankenstein (1818)
 John Carter | 59 | A Confederate soldier who finds himself on Mars. | Expired in 1967 | A Princess of Mars (1912)
 Tarzan | 37 | A man raised by apes in the African jungle. | Expired in 1962 | Tarzan of the Apes (1912)
