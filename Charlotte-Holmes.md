@@ -1,7 +1,4 @@
-# Character Profile Template
-Name:
-
-Nickname(s):
+Nickname(s): Charlie, 
 
 Birth Date:
 
