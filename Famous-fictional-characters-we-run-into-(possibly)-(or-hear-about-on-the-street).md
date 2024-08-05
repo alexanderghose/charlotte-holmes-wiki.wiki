@@ -1,6 +1,6 @@
 # Possibly Alive in 1925
 
-## Other detectives
+## Famous detectives
 Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Sherlock Holmes | 71 | A renowned detective known for his keen observational skills and logic. | Expired in 2023 | A Study in Scarlet (1887)
