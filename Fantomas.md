@@ -1,4 +1,4 @@
-** (possible thematic issue with making this a primary villain: in france he may be seen as a comic figure due to the de Funès films)**
+### **possible thematic issue with making this a primary villain: in france he may be seen as a comic figure due to the de Funès films**
 
 
 
