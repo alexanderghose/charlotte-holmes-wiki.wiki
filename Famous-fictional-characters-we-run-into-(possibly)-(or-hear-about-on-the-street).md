@@ -1,7 +1,7 @@
 # Possibly Alive in 1925
 
 ## Other detectives
-Name | Age in 1925 | Description | Public Domain? | Birth Proof
+Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Sherlock Holmes | 71 | A renowned detective known for his keen observational skills and logic. | Expired in 2023 | A Study in Scarlet (1887)
 Monsieur Lecoq | 97 | A master detective in French literature, precursor to Sherlock Holmes. | Expired in 1918 | L'Affaire Lerouge (1866)
@@ -9,7 +9,7 @@ Lord Peter Wimsey | 35 | A British nobleman and amateur sleuth created by Doroth
 Prince Zaleski | 90 | A Russian nobleman turned detective created by M.P. Shiel. | Expired in 2013 | Prince Zaleski (1895)
 
 ## Famous Criminals
-Name | Age in 1925 | Description | Public Domain? | Birth Proof
+Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Arsène Lupin | 51 | A gentleman thief and master of disguise. | Expired in 1945 | L'Arrestation d'Arsène Lupin (1905)
 Fantômas | 58 | A master criminal from Allain and Souvestre's novels. | Expired in 1944 | Fantômas (1911)
@@ -17,7 +17,7 @@ Moriarty | 84 | The criminal mastermind and arch-nemesis of Sherlock Holmes. | E
 Monsieur Lecoq | 97 | A master detective in French literature, precursor to Sherlock Holmes. | Expired in 1918 | L'Affaire Lerouge (1866)
 
 ## Other celebrities of the time
-Name | Age in 1925 | Description | Public Domain? | Birth Proof
+Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Erik (Phantom of the Opera) | 94 | The tragic Phantom who haunts the Paris Opera House. | Expired in 1995 | Le Fantôme de l'Opéra (1910)
 Dr. Jekyll/Mr. Hyde | 97 | The dual-natured protagonist and antagonist of Stevenson's novel. | Expired in 1967 | Strange Case of Dr Jekyll and Mr Hyde (1886)
@@ -47,7 +47,7 @@ Count Vronsky | 96 | The dashing and handsome officer who has an affair with Ann
 
 # Interesting characters, but Not Alive in 1925
 
-Name | Age in 1925 | Description | Public Domain? | Birth Proof
+Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Athos (Three Musketeers) | 330 | One of the titular musketeers from Dumas' novel. | Expired in 1914 | The Three Musketeers (1844)
 Gavroche | 12 | A street urchin and symbolic figure of youthful rebellion in Les Misérables. | Expired in 1935 | Les Misérables (1862)
