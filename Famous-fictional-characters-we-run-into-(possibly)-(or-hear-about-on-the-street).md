@@ -50,7 +50,7 @@ Count Vronsky | 96 | The dashing and handsome officer who has an affair with Ann
 Name | Age in 1925 | Description | Public Domain? | Reference
 -- | -- | -- | -- | --
 Athos (Three Musketeers) | 330 | One of the titular musketeers from Dumas' novel. | Expired in 1914 | The Three Musketeers (1844)
-Gavroche | 12 | A street urchin and symbolic figure of youthful rebellion in Les Misérables. | Expired in 1935 | Les Misérables (1862)
+Gavroche | 112 | A street urchin and symbolic figure of youthful rebellion in Les Misérables. | Expired in 1935 | Les Misérables (1862)
 Jean Valjean | 156 | The protagonist of Victor Hugo's Les Misérables. | Expired in 1935 | Les Misérables (1862)
 Countess Elizabeth Báthory | 385 | Infamous noblewoman and alleged serial killer from historical records. | Expired in 1930 | Historical Figure (1560)
 Cthulhu | 27 | A cosmic entity created by H.P. Lovecraft, part of the Cthulhu Mythos. | Expired in 2023 | The Call of Cthulhu (1928)
@@ -60,7 +60,7 @@ Javert | 170 | The relentless police inspector from Les Misérables. | Expired i
 René d'Herblay (Aramis) | 328 | One of the Three Musketeers, later becomes a bishop and conspirator. | Expired in 1914 | The Three Musketeers (1844)
 Cyrano de Bergerac | 297 | A nobleman with a large nose who is a brilliant poet and swordsman. | Expired in 1923 | Cyrano de Bergerac (1897)
 Captain Phoebus | 437 | The captain of the guards and love interest of Esmeralda in The Hunchback of Notre-Dame. | Expired in 1923 | The Hunchback of Notre-Dame (1831)
-Marius Pontmercy | 78 | A student and revolutionary in Les Misérables. | Expired in 1935 | Les Misérables (1862)
+Marius Pontmercy | 178 | A student and revolutionary in Les Misérables. | Expired in 1935 | Les Misérables (1862)
 Duke Theseus | 240 | A powerful ruler in Shakespeare's "A Midsummer Night's Dream." | Expired in 1623 | A Midsummer Night's Dream (1605)
 Marquis de Carabas | 137 | A cunning and resourceful nobleman from the fairy tale "Puss in Boots." | Expired in 1938 | Puss in Boots (1697)
 Duke Orsino | 336 | A nobleman in love with the idea of love, from Shakespeare's "Twelfth Night." | Expired in 1623 | Twelfth Night (1601)
