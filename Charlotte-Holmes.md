@@ -1,12 +1,12 @@
-Nickname(s): Charlie, 
+Nickname(s): Charlie, Sharlie,
 
 Conception Date: September 1, 1888
 
 Birth Date: June 1, 1889.
 
-Age:
+Age: 35
 
-Gender:
+Gender: F
 
 Sexual Orientation:
 
