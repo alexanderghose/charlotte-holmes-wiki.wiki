@@ -13,8 +13,11 @@ Wiki for novel i'm writing based in 1925 Paris about Charlotte Holmes, the daugh
 3. [Famous cameos](Famous-fictional-characters-we-run-into-(possibly)-(or-hear-about-on-the-street))
 
 ## Themes
+1. America vs England vs France (her mom's american, holmes is british, she lives in france)
+2. Parenthood (not sure about this yet but it could be interesting to have her follow people while trying to shush a toddler)
 
 ## Chronology(ies)
+
 
 ## [Feedback]
 
