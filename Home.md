@@ -8,8 +8,13 @@ Wiki for novel i'm writing based in 1925 Paris about Charlotte Holmes, the daugh
 
 
 ## Characters
+1. Charlotte Holmes
+2. 
+
 ## Themes
+
 ## Chronology(ies)
+
 ## [Feedback]
 
 Meta:
