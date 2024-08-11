@@ -10,6 +10,7 @@ Wiki for novel i'm writing based in 1925 Paris about Charlotte Holmes, the daugh
 ## Characters
 1. [Charlotte Holmes](Charlotte-Holmes)
 2. [Fantomas](Fantomas)
+3. [Famous cameos](Famous-fictional-characters-we-run-into-(possibly)-(or-hear-about-on-the-street))
 
 ## Themes
 
