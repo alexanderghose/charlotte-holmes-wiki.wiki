@@ -8,9 +8,10 @@ Wiki for novel i'm writing based in 1925 Paris about Charlotte Holmes, the daugh
 
 
 ## Characters
-1. [Charlotte Holmes](Charlotte-Holmes)
-2. [Fantomas](Fantomas)
-3. [Famous cameos](Famous-fictional-characters-we-run-into-(possibly)-(or-hear-about-on-the-street))
+1. [Charlotte Holmes](Charlotte-Holmes-(fangirl))
+1. [Charlotte Holmes](Charlotte-Holmes-(goddaughter))
+1. [Fantomas](Fantomas)
+1. [Famous cameos](Famous-fictional-characters-we-run-into-(possibly)-(or-hear-about-on-the-street))
 
 ## Themes
 1. America vs England vs France (her mom's american, holmes is british, she lives in france)
