@@ -1,3 +1,5 @@
+# This is a proposed idea where Charlotte Holmes is Holmes's goddaughter.
+
 Nickname(s): Charlie, Sharlie,
 
 Conception Date: September 1, 1888
