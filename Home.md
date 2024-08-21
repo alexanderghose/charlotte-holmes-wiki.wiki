@@ -7,9 +7,9 @@ Wiki for novel i'm writing based in 1925 Paris about Charlotte Holmes, the daugh
 4. [Feedback](#feedback)
 
 
-## Characters
-1. [Charlotte Holmes](Charlotte-Holmes-(fangirl))
-1. [Charlotte Holmes](Charlotte-Holmes-(goddaughter))
+## Character Ideas
+1. [Charlotte Holmes (fangirl)](Charlotte-Holmes-(fangirl))
+1. [Charlotte Holmes (goddaughter)](Charlotte-Holmes-(goddaughter))
 1. [Fantomas](Fantomas)
 1. [Famous cameos](Famous-fictional-characters-we-run-into-(possibly)-(or-hear-about-on-the-street))
 
