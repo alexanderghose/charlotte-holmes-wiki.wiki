@@ -2,7 +2,7 @@
 
 Nickname(s): Charlie, Sharlie,
 
-Conception Date: September 1, 1888
+Conception Date: September 1, 1861
 
 Birth Date: June 1, 1889.
 
