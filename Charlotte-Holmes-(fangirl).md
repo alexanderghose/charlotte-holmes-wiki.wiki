@@ -1,9 +1,11 @@
 _This is a proposed idea where Charlotte Holmes is a noblewoman OBSESSED with Holmes, idolizes him... tries to BE him. Including his manners._
 _And succeeds._
+So I think she keeps unsuccessfully trying to court him in the most of the stories (as a romantic side-story).
+Phil has this great idea where at some point she falls for someone else (maybe a villain) and suddenly Holmes is interested. Can put a bit of spark into the story when the one-sided-love-story gets old.
 
 Nickname(s): Charlie, Sharlie,
 
-Birth Date: June 1, 1854
+Birth Date: June 1, 1854 (same as holmes?)
 
 Age: 26
 
