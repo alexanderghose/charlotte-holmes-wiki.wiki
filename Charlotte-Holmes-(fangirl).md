@@ -1,5 +1,5 @@
-# This is a proposed idea where Charlotte Holmes is a noblewoman OBSESSED with Holmes, idolizes him... tries to BE him. Including his manners.
-## And succeeds.
+_This is a proposed idea where Charlotte Holmes is a noblewoman OBSESSED with Holmes, idolizes him... tries to BE him. Including his manners._
+_And succeeds._
 
 Nickname(s): Charlie, Sharlie,
 
